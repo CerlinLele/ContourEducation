@@ -1,9 +1,18 @@
 # Software Engineer Technical Assessment
+
+Hi Yilin,
+
+Congratulations! We are excited to progress you to the next stage of the hiring process for the **Software Engineer** role here at Contour. This email contains important information, so please read through it in detail.
+
 ## Technical Assessment
 
 This is a **pre-interview stage** and asks you to showcase your technical capability through an **assessment task**. Full details are included below.
 
 Please note that only submissions that achieve the standard we are looking for will be invited to interview. In recognition of your contribution, unsuccessful applicants will receive a small digital gift from us.
+
+The **deadline** to complete the assignment is within **48 hours** of this email being sent. Submit your work using the link below:
+
+[Upload your submission](https://ats.rippling.com/document-upload/193e233c-ef8c-4188-ac68-e0351011d933/420394a6cb8a379d446654a78c1e69d95427d32646bb0a9fee7bd04e41383256)
 
 ## Assessment
 
@@ -96,3 +105,13 @@ Our assessment will primarily focus on:
 - Whether your choices are consistent
 
 We do not expect a perfect implementation. If, given more time, you would have done something differently or better, you may mention that during the interview.
+
+## Contact
+
+If you have any questions, please email us at [hr@contoureducation.com.au](mailto:hr@contoureducation.com.au).
+
+Thank you,
+
+Paul Smith  
+People and Culture Team at Contour  
+[contour.com.au](http://contour.com.au) | 1800 888 300 | [hello@contoureducation.com.au](mailto:hello@contoureducation.com.au)
